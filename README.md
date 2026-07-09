@@ -38,7 +38,7 @@ npx playwright show-report       # abre o relatório visual
 | Aula | Tema | Arquivo |
 |------|------|---------|
 | 01 | Seu primeiro teste: do zero ao verde | `tests/example.spec.ts` |
-| 02 | Nosso primeiro teste do zero (login no Avant QA's) | `tests/login.spec.ts` *(em breve)* |
+| 02 | Nosso primeiro teste do zero (login no Avant QA's) | `tests/login.spec.ts` |
 
 *(a tabela cresce conforme o curso avança)*
 
