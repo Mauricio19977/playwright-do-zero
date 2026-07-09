@@ -1,0 +1,19 @@
+{
+  "name": "playwright-do-zero",
+  "version": "1.0.0",
+  "description": "Repositório companheiro do curso Automação de Testes com Playwright — Avant QA's",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "automacao", "qa", "testes", "avant"],
+  "author": "Avant QA's",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0"
+  }
+}
